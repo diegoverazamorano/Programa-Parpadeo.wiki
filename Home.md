@@ -15,9 +15,21 @@ En la unión o junta de estas dos secciones o patillas se forma una barrera de p
 
 ![LED](https://www.areatecnologia.com/electronica/imagenes/polarizacion-diodo.jpg)
 
+En la imagen anterior se puede observar que la disposición de led en la instalación determina si esta produce un efecto en el diodo. En la sección izquierda se observa que el lado negativo del LED está conectado al lado positivo de la fuente permitiendo el flujo de corriente y que éste se encienda; por otro lado, en la sección derecha, el lado positivo del LED está conectado al lado positivo, no permitiendo que ésta se encienda.
+
 **Potencia de funcionamiento**
 
 Para generar la diferencia de potencial necesario para que los electrones pasen de la región negativa a la positiva se debe aplicar una corriente que dependerá de varios factores inherentes al LED, los principales son: Composición de metales del cátodo y ánodo, y el color de la LED. Los rangos de generación van desde 1.7 [volts] para una LED roja de bajo brillo hasta los 4.6 [volts] para una LED azul brillante o luces LED especializadas.
+
+* Ecuación de cálculo:
+
+Potencia=Voltaje*Corriente
+
+Donde:
+
+1. Potencia: Es la potencia que consume el LED.
+2. Voltaje: Depende de la composición de las patillas, la intensidad del brillo y el color de la LED.
+3. Corriente: Es la corriente que pasa por el dispositivo, en este caso Arduino UNO, está definida de fábrica a 1 [Ampere] ó 1000 [miliApere]
 ### b) Potenciómetro
 Un potenciómetro es una resistencia variable conformada por un cursor y tres terminales que se comporta como un divisor de tensión o voltaje. Esto se produce debido a que el cursor, al ser manipulado, obtiene una fracción de la diferencia de potencial total que recorre el dispositivo entre la terminal central (correspondiente al cursor) y una terminar lateral. Su función en términos mecatrónicos es la de controlar y regular la tensión que recorre los distintos aparatos o dispositivos pertenecientes al circuito conformado.
 ### c) SBC
@@ -29,7 +41,11 @@ Todas las placas computadoras o dispositivos basados en _microprocesadores_ nece
 
 La compañía Arduino presenta osciladores de cuarzo que, dependiendo del modelo, varían desde los 8 [MHz] hasta los 84 [MHz], equivalentes a instrucciones ejecutadas en velocidades de 125 nanosegundos a 11,9 nanosegundos respectivamente.
 
-## 2.- Programas
+## 2.- Circuito eléctrico
+
+![Circuito eléctrico](https://drive.google.com/open?id=17IufYraNzSkKg9NEBy2oRenh3iVWpzCC)
+
+## 3.- Programas
 En este apartado se mostraran los programas usados para realizar la acción de encender y apagar una luz LED.
 ### a) Blink o parpadeo
 El presenteste programa fue extraido de los ejemplos del programa Arduino, este permite modificar el tiempo de encendido y apagado del pin 13 de la placa Arduino la cual, a su vez, cuenta con un led en dicha posición
