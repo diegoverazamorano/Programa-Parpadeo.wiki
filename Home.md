@@ -13,6 +13,8 @@ La estructura de un LED se compone de dos regiones o patillas (una más larga qu
 
 En la unión o junta de estas dos secciones o patillas se forma una barrera de potencia, la cual impide el paso de electrones desde la sección negativa hacia la positiva. Solo cuando al diodo se le aplica a ambos extremos un voltaje proveniente de una _corriente directa_ (CD) los electrones presentes en la sección negativa comienzan a cargarse negativamente hasta que tengan la suficiente energía como para romper la barrera del potencial y así posicionarse en la sección positiva. Es en este momento cuando es liberada esa energía en exceso que presenta el electrón en forma de fotón de luz.
 
+![LED](https://www.areatecnologia.com/electronica/imagenes/polarizacion-diodo.jpg)
+
 **Potencia de funcionamiento**
 
 Para generar la diferencia de potencial necesario para que los electrones pasen de la región negativa a la positiva se debe aplicar una corriente que dependerá de varios factores inherentes al LED, los principales son: Composición de metales del cátodo y ánodo, y el color de la LED. Los rangos de generación van desde 1.7 [volts] para una LED roja de bajo brillo hasta los 4.6 [volts] para una LED azul brillante o luces LED especializadas.
