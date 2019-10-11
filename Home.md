@@ -95,6 +95,7 @@ El presente programa permite modificar el tiempo de encendido y apagado del pin 
 ***
 ### c) Blink Con Cambio De Intensidad Y Potenciómetro
 El presente programa permite modificar el tiempo de encendido y apagado del pin 13 de la placa Arduino el cual, a su vez, cuenta con un led en dicha posición. Ademas cambia el valor de la intensidad de la luz modificando la variable i.
+* Código: https://github.com/diegoverazamorano/Programa-Parpadeo/blob/master/Blink_Con_Cambio_De_Intensidad_Y_Pontenci_metro.ino
 ***
 `int i;`                              > Declarar variable entera i
 
