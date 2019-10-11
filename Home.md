@@ -33,6 +33,9 @@ La compañía Arduino presenta osciladores de cuarzo que, dependiendo del modelo
 En este apartado se mostraran los programas usados para realizar la acción de encender y apagar una luz LED.
 ### a) Blink o parpadeo
 El presenteste programa fue extraido de los ejemplos del programa Arduino, este permite modificar el tiempo de encendido y apagado del pin 13 de la placa Arduino la cual, a su vez, cuenta con un led en dicha posición
+
+* Código: https://github.com/diegoverazamorano/Programa-Parpadeo/blob/master/Blink.ino
+
 ***
 `void setup() {`
 
