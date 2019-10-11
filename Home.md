@@ -57,6 +57,7 @@ El presenteste programa fue extraido de los ejemplos del programa Arduino, este 
 ***
 ### b) Blink Con Cambio De Intensidad
 El presente programa permite modificar el tiempo de encendido y apagado del pin 13 de la placa Arduino la cual, a su vez, cuenta con un led en dicha posición. Ademas cambia el valor de la intensidad de la luz modificando la variable i.
+* Código: https://github.com/diegoverazamorano/Programa-Parpadeo/blob/master/Blink_Con_Cambio_De_Intensidad.ino
 ***
 `int i;`                              > Declarar variable entera i
 
