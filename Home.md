@@ -42,9 +42,11 @@ Todas las placas computadoras o dispositivos basados en _microprocesadores_ nece
 La compañía Arduino presenta osciladores de cuarzo que, dependiendo del modelo, varían desde los 8 [MHz] hasta los 84 [MHz], equivalentes a instrucciones ejecutadas en velocidades de 125 nanosegundos a 11,9 nanosegundos respectivamente.
 
 ## 2.- Circuito eléctrico
+En este apartado se mostrará y describirá la instalación del circuito eléctrico de los componentes.
 
-![Circuito eléctrico](https://drive.google.com/open?id=17IufYraNzSkKg9NEBy2oRenh3iVWpzCC)
+![Circuito eléctrico](https://i.ibb.co/gdxs00v/Circuito-El-ctrico.png)
 
+Como se puede apreciar en la figura del PIN 13 (como se estipula en el código más abajo) se conecta a la linea negativa de la _protoboard_, luego se conecta una _resistencia_ hacia la linea de corriente _h_ para luego, a partir de esta linea, conectar la LED por su línea negativa. Luego se conecta el lado positivo del LED a la línea positiva de la _protoboard_ y de ahí a la terminal del Arduino UNO.
 ## 3.- Programas
 En este apartado se mostraran los programas usados para realizar la acción de encender y apagar una luz LED.
 ### a) Blink o parpadeo
